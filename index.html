@@ -192,6 +192,17 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   padding:8px 14px;background:rgba(255,255,255,0.04);
   border:1px solid var(--dl-border);border-radius:999px;
 }
+.section-logo.logo-neptun{background:#0b0b0b;border-color:rgba(0,204,10,0.30);padding:8px 22px;gap:10px;color:#fff}
+.section-logo.logo-neptun svg{height:34px;width:auto;display:block}
+.section-logo.logo-neptun .ng-word{font-weight:800;letter-spacing:.14em;font-size:15px;line-height:1;text-transform:uppercase}
+.section-logo.logo-neptun .ng-word em{font-style:normal;color:var(--ng-green)}
+.bf-panel{position:relative;border:1px solid rgba(255,174,16,0.60)!important;background:linear-gradient(135deg,rgba(255,174,16,0.14) 0%,rgba(20,20,20,0.92) 55%)!important;box-shadow:0 0 0 1px rgba(255,174,16,0.15),0 18px 60px rgba(255,174,16,0.14);padding-top:30px}
+.bf-panel h3{font-size:26px!important;color:#fff}
+.bf-badge{display:inline-block;background:#FFAE10;color:#000;font-weight:800;letter-spacing:.16em;font-size:11px;padding:6px 14px;border-radius:999px;margin-bottom:12px;text-transform:uppercase}
+.bf-panel .kpi-card{background:rgba(0,0,0,0.45);border-color:rgba(255,174,16,0.28)}
+.bf-panel .kpi-val{font-size:28px!important}
+.bf-panel .kpi-card.highlight{background:rgba(255,174,16,0.16);border-color:#FFAE10}
+.bf-panel .kpi-card.highlight .kpi-val{font-size:34px!important;color:#FFAE10}
 .section-logo{
   display:inline-flex;align-items:center;justify-content:center;
   height:54px;width:auto;margin-bottom:18px;opacity:0.95;
@@ -459,7 +470,7 @@ body{--brand-accent:var(--accent)}
 
     <div class="section-head">
       <div>
-        <img class="section-logo" src="https://neptunglobe.hu/images/rendszer/NeptunGlobe_Primary-dark_bg-full_vertical.svg" alt="Neptun Globe">
+        <div class="section-logo logo-neptun" role="img" aria-label="Neptun Globe"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="20" cy="20" r="16" stroke="#00CC0A" stroke-width="2.4"/><ellipse cx="20" cy="20" rx="7" ry="16" stroke="#00CC0A" stroke-width="2"/><path d="M4 20h32M7 11.5h26M7 28.5h26" stroke="#00CC0A" stroke-width="1.8"/></svg><span class="ng-word">Neptun <em>Globe</em></span></div>
         <h2>Neptun Globe — <em style="color:var(--ng-green)">Facebook hirdetések</em></h2>
       </div>
       <div class="meta">Kampányok: <strong style="color:#fff">Prospecting_CBO | ngshop.hu</strong> · Black Days</div>
@@ -585,7 +596,8 @@ body{--brand-accent:var(--accent)}
     </div>
 
     <!-- Black Friday panel -->
-    <div class="panel" style="margin-bottom:28px">
+    <div class="panel bf-panel" style="margin-bottom:36px">
+      <span class="bf-badge">Black Friday · 2026. november 27–29.</span>
       <h3>Black Friday kampány — Neptun Globe</h3>
       <div class="panel-sub">2026. november 26–29. · Meta hirdetések és a webshop forgalma (Google Analytics)</div>
       <p>A Black Friday hétvégére két kampányt indítottunk: az <strong>NG | Black Days | Teaser | Traffic</strong> kampány november 26-án, a hétvége előtti napon építette a figyelmet (29 744 megjelenés, 538 kattintás, 20 000 Ft költés), az <strong>NG | DPA | BlackDays</strong> dinamikus termékhirdetés pedig november 27–29. között, a hétvégén szólította meg az érdeklődőket és a korábbi látogatókat (8 958 Ft költés).</p>
@@ -762,7 +774,8 @@ body{--brand-accent:var(--accent)}
     </div>
 
     <!-- Black Friday panel -->
-    <div class="panel" style="margin-bottom:28px">
+    <div class="panel bf-panel" style="margin-bottom:36px">
+      <span class="bf-badge">Black Friday · 2026. november 27–29.</span>
       <h3>Black Friday kampány — Mosódepó</h3>
       <div class="panel-sub">2026. november 26–29. · Meta hirdetések és a webshop összes rendelése</div>
       <p>A Black Friday hétvégére a Mosódepó Meta-fiókjában két kampány futott: az <strong>MD | Black Days | Traffic</strong> (november 26–29., 19 928 Ft költés, 37 400 megjelenés, 575 kattintás) a webshop akciós oldalára hozott látogatókat, az <strong>MD | DPA | Black Friday</strong> dinamikus termékhirdetés (november 27–29., 8 904 Ft) pedig a termékeket mutatta meg az érdeklődőknek és a korábbi látogatóknak.</p>
